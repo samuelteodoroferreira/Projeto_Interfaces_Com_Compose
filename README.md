@@ -67,8 +67,17 @@ Uma tela intuitiva com validações de campo.
 
 ### Tecnologias Utilizadas
 Ferramenta	Descrição
+
 Kotlin	Linguagem base do projeto.
+
 Jetpack Compose	Toolkit moderno para construção de UI nativa.
+
 Room / SQLite	Biblioteca de persistência para salvar os dados localmente.
+
 Navigation Compose	Gerenciamento de rotas e troca de telas.
-Material 3	Padrão de design para componentes visuais.# Projeto_Interfaces_Com_Compose
+
+Material 3	Padrão de design para componentes visuais.
+
+### Projeto_Interfaces_Com_Compose
+
+### Aluno: Samuel Teodoro Ferreira
